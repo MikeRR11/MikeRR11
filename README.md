@@ -8,7 +8,7 @@ Desarrollador de software enfocado en sistemas de información geográfica (GIS)
 
 ### Proyectos institucionales (IGAC)
 
-Lidero el desarrollo de nuevas funcionalidades en plataformas públicas del Instituto Geográfico Agustín Codazzi (IGAC):
+Soy responsable del desarrollo y la evolución funcional de las siguientes plataformas públicas del Instituto Geográfico Agustín Codazzi (IGAC):
 
 - [Diccionario Geográfico de Colombia](https://diccionario.igac.gov.co)
 - [Visor de Estado de Estaciones GNSS](https://estadoestacionesgnss.igac.gov.co/)
