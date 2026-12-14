@@ -8,15 +8,18 @@ Desarrollador de software enfocado en sistemas de información geográfica (GIS)
 
 ### Proyectos institucionales (IGAC)
 
-He participado en el desarrollo de plataformas públicas del Instituto Geográfico Agustín Codazzi (IGAC):
+Lidero el desarrollo de nuevas funcionalidades en plataformas públicas del Instituto Geográfico Agustín Codazzi (IGAC):
 
 - [Diccionario Geográfico de Colombia](https://diccionario.igac.gov.co)
 - [Visor de Estado de Estaciones GNSS](https://estadoestacionesgnss.igac.gov.co/)
 - [Red Geodésica Nacional](https://redgeodesica.igac.gov.co/)
+- [Sistema de Monitoreo Geomagnético — Observatorio de Fúquene (FUQ)](https://monitor-fuq.igac.gov.co/)
 - [Expediciones IGAC](https://www.igac.gov.co/expediciones-igac)
+
+También participé en:
+
 - [Oficialización de productos cartográficos (Ortofoto, MDT, base de datos vectorial)](https://www.igac.gov.co/el-igac/areas-estrategicas/direccion-de-gestion-de-informacion-geografica/oficializacion-de-productos-cartograficos-ortofoto-mdt-base-de-datos-vectorial)
 
 ### Proyectos públicos
 
-- [ECR-Casio](https://github.com/MikeRR11/ECR-Casio) — Intento de conexión con una registradora Casio (sin soporte oficial de app)
-- [Toolbox-Metadatos-ISO19139](https://github.com/MikeRR11/Toolbox-Metadatos-ISO19139) — Toolbox de ArcGIS Pro para generación automática de metadatos ISO 19139/19115 (proyecto de grado, Especialización en SIG)
+- [GeoOpen-Metadata](https://github.com/MikeRR11/GeoOpen-Metadata) — Aplicación web libre y local para generar metadatos ISO 19139 y su PDF de ortoimagen, MDT, MDS y bases de datos vectoriales, sin ArcGIS
