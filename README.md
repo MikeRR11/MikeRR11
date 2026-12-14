@@ -4,7 +4,7 @@ Desarrollador de software enfocado en sistemas de información geográfica (GIS)
 
 - 🛠️ Stack principal: Python, JavaScript/TypeScript, HTML/CSS
 - 🌍 Interés en geoprocesamiento, SIG y automatización de flujos de datos
-- 💻 Entorno de trabajo: Linux
+- 💻 Entorno de trabajo: Linux y Windows
 
 ### Proyectos institucionales (IGAC)
 
