@@ -24,3 +24,5 @@ También participé en:
 
 - [GeoOpen-Metadata](https://github.com/MikeRR11/GeoOpen-Metadata) — Aplicación web libre y local para generar metadatos ISO 19139 y su PDF de ortoimagen, MDT, MDS y bases de datos vectoriales, sin ArcGIS
 - [Toolbox-Metadatos-ISO19139](https://github.com/MikeRR11/Toolbox-Metadatos-ISO19139) — Toolbox de ArcGIS Pro para generación automática de metadatos ISO 19139/19115 (proyecto de grado, Especialización en SIG)
+- [MAGNA-SIRGAS-AWO](https://github.com/MikeRR11/MAGNA-SIRGAS-AWO) — MAGNA-SIRGAS AWO (Advanced Workbench for Operations): herramientas geodésicas para Colombia. Versión derivada no oficial de MAGNA-SIRGAS PRO 7 del IGAC (GPL-3.0-or-later)
+- [topo-mcp](https://github.com/MikeRR11/topo-mcp) — Servidor MCP para procesar nubes de puntos LiDAR y fotogramétricas con lenguaje natural: suelo, MDT con control de huecos, curvas, volúmenes y exactitud ASPRS (PDAL + GDAL)
